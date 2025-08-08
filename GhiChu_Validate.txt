@@ -1,0 +1,15 @@
+Validate form:
+- Thêm các thư viện:
+	+ Validation API
+	+ Hibernate Validator
+
+1. Sử dụng các annotation cho các class đổ dữ liệu
+vào của form:
+	@NotNull(message="...")
+		với các kiểu: Integer, Float, Double,
+		Long, Datetime, Boolean
+	@NotBlank (@NotEmpty: Dấu cách vẫn nhận)
+		với: String
+	@Regex(pattern="...",mesasage="")
+
+2. Thêm vào annotation cho controller

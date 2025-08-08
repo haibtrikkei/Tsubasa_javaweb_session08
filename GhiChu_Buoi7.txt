@@ -1,0 +1,27 @@
+Công việc 1:
+1. Tạo ứng dụng web khi chạy sẽ hiện lên 1 form
+	(giống form insert)
+2. Nhập dữ liệu vào form và submit lên server
+3. Server xử lý và lưu dữ liệu vào database
+4. Phẩn hồi kết quả về cho người dùng
+	(có được hay không)
+
+Xử lý với Spring web MVC:
+- Sử dụng kỹ thuật DataBinding
+
+B1: Tạo liên kết để thực hiện chức năng (insert)
+	- Liên kết được gọi đến controller
+
+	-> Có thể cấu hình để controller đó được chạy luôn
+
+B2: Cài đặt phương thức trên controller để khởi tạo đối tượng
+	cho form cần insert
+
+B3: Tạo form để insert theo bộ thẻ của spring web mvc
+	- Thêm chỉ thị xử lý để đưa thẻ của spring vào trang view
+	- Tạo form theo tiền tố không gian tên
+
+B4: Tạo controller để nhận dữ liệu của form khi submit lên
+
+
+

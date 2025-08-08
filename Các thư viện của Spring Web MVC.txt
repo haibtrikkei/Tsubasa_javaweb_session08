@@ -1,0 +1,28 @@
+Lúc tạo ứng dụng: Chọn Jakarta EE 10 hoặc 11
+
+1. Thư viện Spring Web MVC:
+    // https://mvnrepository.com/artifact/org.springframework/spring-webmvc
+    implementation("org.springframework:spring-webmvc:6.2.9")
+
+2. Thư viện kết nối CSDL
+    // https://mvnrepository.com/artifact/mysql/mysql-connector-java
+    implementation("mysql:mysql-connector-java:8.0.33")
+
+3. Thư viện sử dụng JSTL:
+    // https://mvnrepository.com/artifact/jakarta.servlet.jsp.jstl/jakarta.servlet.jsp.jstl-api
+    implementation("jakarta.servlet.jsp.jstl:jakarta.servlet.jsp.jstl-api:3.0.2")
+
+    // https://mvnrepository.com/artifact/org.glassfish.web/jakarta.servlet.jsp.jstl
+    implementation("org.glassfish.web:jakarta.servlet.jsp.jstl:3.0.1")
+
+4. Thư viện validate dữ liệu
+    // https://mvnrepository.com/artifact/org.hibernate.validator/hibernate-validator
+    implementation("org.hibernate.validator:hibernate-validator:9.0.1.Final")
+
+5. Thư viện upload ảnh
+   // https://mvnrepository.com/artifact/commons-fileupload/commons-fileupload
+   implementation("commons-fileupload:commons-fileupload:1.6.0")
+
+6. Thư viện cloudinary (dùng để upload ảnh lên cloudinary)
+   // https://mvnrepository.com/artifact/com.cloudinary/cloudinary-http45
+   implementation("com.cloudinary:cloudinary-http45:1.39.0")

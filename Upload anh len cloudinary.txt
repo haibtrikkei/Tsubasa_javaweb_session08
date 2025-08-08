@@ -1,0 +1,10 @@
+1. Đăng nhập vào cloudinary
+	https://cloudinary.com/
+
+	Có các thông tin:
+		- cloud_name:
+		- cloud_apiKey:
+		- cloud_secret:
+2. Thêm thư viện của cloud vào:
+// https://mvnrepository.com/artifact/com.cloudinary/cloudinary-http5
+implementation("com.cloudinary:cloudinary-http5:2.0.0")
